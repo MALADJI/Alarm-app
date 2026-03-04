@@ -1,0 +1,121 @@
+.alarm-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 2rem;
+  border-radius: 16px;
+  background: #f9f9f9;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.clock {
+  margin-bottom: 1.2rem;
+}
+
+.label {
+  display: block;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.time {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #222;
+}
+
+.input-group {
+  margin-bottom: 1.5rem;
+}
+
+input[type="time"] {
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+button {
+  padding: 0.7rem 1.4rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 12px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.set-msg {
+  margin-top: 1rem;
+  color: green;
+  font-weight: 500;
+}
+.alarm-container {
+  max-width: 500px;
+  margin: auto;
+  padding: 2rem;
+  border-radius: 12px;
+  background: #f0f0f0;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.dark-theme {
+  background: #121212;
+  color: #fff;
+}
+
+.input-group, .theme-toggle {
+  margin-top: 1rem;
+}
+
+.alarm-list {
+  list-style: none;
+  padding: 0;
+}
+
+.alarm-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+  padding: 0.5rem;
+  background: #fff;
+  border-radius: 8px;
+}
+
+.dark-theme .alarm-list li {
+  background: #333;
+}
+
+.clock {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.label {
+  font-size: 0.9rem;
+  color: #888;
+  display: block;
+}
+
+.buttons button {
+  margin-left: 0.5rem;
+}
+

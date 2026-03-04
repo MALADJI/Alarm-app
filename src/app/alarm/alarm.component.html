@@ -1,0 +1,58 @@
+<div [class.dark-theme]="isDarkTheme" class="alarm-container">
+  <h1>⏰ Angular Multi-Alarm Clock</h1>
+
+  <!-- Current Time -->
+  <div class="clock">
+    <span class="label">Current Time</span>
+    <div class="time">{{ currentTime }}</div>
+  </div>
+
+  <!-- Alarm Input -->
+  <div class="input-group">
+    <label for="alarmTime">Set Alarm:</label>
+    <input type="time" [(ngModel)]="newAlarm.time" />
+  </div>
+
+  <!-- Sound Select -->
+  <div class="input-group">
+    <label for="sound">Select Sound:</label>
+    <select [(ngModel)]="newAlarm.sound">
+      <option *ngFor="let sound of soundOptions" [value]="sound.url">
+        {{ sound.name }}
+      </option>
+    </select>
+  </div>
+
+  <!-- Volume Control -->
+  <div class="input-group">
+    <label>Volume: {{ newAlarm.volume * 100 | number:'1.0-0' }}%</label>
+    <input type="range" min="0" max="1" step="0.01" [(ngModel)]="newAlarm.volume" />
+  </div>
+
+  <!-- Add Alarm -->
+  <button (click)="addAlarm()" [disabled]="!newAlarm.time">Add Alarm</button>
+
+  <!-- Alarm List -->
+  <h2>🕑 Alarms</h2>
+  <ul class="alarm-list">
+    <li *ngFor="let alarm of alarms; let i = index">
+      <div>
+        <strong>{{ alarm.time }}</strong>
+        <span class="label">{{ getSoundName(alarm.sound) }}</span>
+      </div>
+      <div class="buttons">
+        <button (click)="snoozeAlarm(i)" [disabled]="!alarm.ringing">Snooze</button>
+        <button (click)="stopAlarm(i)" [disabled]="!alarm.ringing">Stop</button>
+        <button (click)="deleteAlarm(i)">Delete</button>
+      </div>
+    </li>
+  </ul>
+
+  <!-- Theme Toggle -->
+  <div class="theme-toggle">
+    <label>
+      <input type="checkbox" [(ngModel)]="isDarkTheme" />
+      Toggle Dark Theme 🌙/☀️
+    </label>
+  </div>
+</div>
