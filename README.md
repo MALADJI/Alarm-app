@@ -1,59 +1,102 @@
-# AlarmApp
+# ⏰ Angular Multi-Alarm Clock
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.0.0.
+A sleek, feature-rich alarm clock web application built with **Angular**. Set multiple alarms with custom sounds and volume control, snooze or stop ringing alarms, and switch between light and dark themes — all in a clean, responsive UI.
 
-## Development server
+---
 
-To start a local development server, run:
+## 📖 About
+
+**Angular Multi-Alarm Clock** is a front-end web application that lets users manage multiple alarms simultaneously from their browser. It was built as a hands-on Angular project to practice component-based architecture, two-way data binding, and real-time interval-based logic.
+
+The app checks the current time every second and automatically triggers any alarm whose set time matches — playing a looping audio alert and notifying the user. Each alarm is fully independent, with its own sound choice and volume setting.
+
+---
+
+## ✨ Features
+
+- 🕐 **Live Clock** — Displays the current time, updated every second
+- ➕ **Multiple Alarms** — Add as many alarms as you need, all tracked independently
+- 🔔 **Custom Sounds** — Choose from 4 built-in alarm sounds (Beep, Soft Bell, Chime, Bell)
+- 🔊 **Volume Control** — Fine-tune the volume per alarm using a range slider
+- 😴 **Snooze** — Snooze any ringing alarm by 5 minutes with one click
+- ⏹️ **Stop** — Instantly silence a ringing alarm
+- 🗑️ **Delete** — Remove any alarm from the list at any time
+- 🌙 **Dark / Light Theme** — Toggle between dark and light UI themes
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| [Angular](https://angular.io/) | Front-end framework |
+| TypeScript | Component logic |
+| HTML5 / CSS3 | Templating and styling |
+| Web Audio API | Alarm sound playback |
+| Angular `FormsModule` | Two-way data binding (`ngModel`) |
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js (v18+)
+- Angular CLI
 
 ```bash
+npm install -g @angular/cli
+```
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/MALADJI/Alarm-app.git
+
+# Navigate into the project
+cd Alarm-app
+
+# Install dependencies
+npm install
+
+# Start the development server
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Then open your browser at `http://localhost:4200`.
 
-## Code scaffolding
+---
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## 📂 Project Structure
 
-```bash
-ng generate component component-name
+```
+src/
+└── app/
+    ├── alarm/
+    │   ├── alarm.component.ts       # Alarm logic (add, play, snooze, stop, delete)
+    │   ├── alarm.component.html     # Alarm UI template
+    │   └── alarm.component.css      # Component styles
+    ├── app.html                     # Root template
+    └── app-module.ts                # App module & imports
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
-```
+## 📸 How It Works
 
-## Building
+1. **Set a time** using the time picker input
+2. **Choose a sound** from the dropdown list
+3. **Adjust the volume** with the slider
+4. Click **Add Alarm** — the alarm is saved to the list
+5. When the current time matches an alarm, it **rings automatically**
+6. Use **Snooze** to delay by 5 minutes, or **Stop** to silence it
 
-To build the project run:
+---
 
-```bash
-ng build
-```
+## 📄 License
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+This project is open source and available under the [MIT License](LICENSE).
 
-## Running unit tests
+---
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+> Built with ❤️ using Angular
